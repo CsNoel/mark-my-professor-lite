@@ -1,0 +1,183 @@
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 2.5rem;
+}
+
+#course-info-container {
+    background: var(--light-background-color);
+
+    padding: 1.5rem;
+
+    border-radius: 10px;
+
+    width: 100%;
+}
+
+#course-info-category {
+    font-size: 1rem;
+
+    font-style: italic;
+
+    filter: brightness(0.5);
+}
+
+#course-info-description-container > h2 {
+    margin-bottom: 0.75rem;
+}
+
+#course-info-description-container > p {
+    background: var(--tertiary-background-color);
+
+    padding: 1rem;
+
+    border-radius: 10px;
+}
+
+#category-info-rating {
+    background: var(--primary-color);
+
+    width: 100%;
+    height: 1.5rem;
+
+    border-radius: 10px;
+
+    padding: 0.25rem;
+}
+
+#category-info-rating > div {
+    background: var(--secondary-color);
+
+    color: var(--secondary-text-color);
+
+    text-align: center;
+
+    font-weight: 600;
+
+    height: 100%;
+
+    border-radius: 10px;
+}
+
+#send-comment-container {
+    background: var(--light-background-color);
+
+    width: 100%;
+}
+
+#send-comment-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 1rem;
+
+    padding: 1.5rem;
+
+    border-radius: 10px;
+}
+
+#send-comment-form > textarea {
+    width: 100%;
+
+    padding: 0.75rem;
+
+    font-size: 1rem;
+
+    color: var(--primary-text-color);
+
+    min-height: 10rem;
+
+    background: var(--tertiary-background-color);
+
+    border-radius: 10px;
+    border: none;
+
+    resize: none;
+}
+
+#comments-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 1.5rem;
+
+    width: 100%;
+}
+
+.rating-card {
+    background: var(--light-background-color);
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1rem;
+
+    padding: 1.5rem;
+}
+
+.rating-card-rating {
+    background: var(--primary-color);
+
+    width: 100%;
+    height: 1.5rem;
+
+    border-radius: 10px;
+
+    padding: 0.25rem;
+}
+
+.rating-card-rating > div {
+    background: var(--secondary-color);
+
+    height: 100%;
+
+    border-radius: 10px;
+
+    color: var(--secondary-text-color);
+
+    font-weight: 600;
+    text-align: center;
+}
+
+.rating-card-author {
+    font-weight: 500;
+}
+
+.rating-card-text {
+    background: var(--tertiary-background-color);
+
+    padding: 1rem;
+
+    border-radius: 10px;
+}
+
+#login-to-comment {
+    padding: 1rem;
+}
+
+#image-upload {
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #21212157;
+    color: #fff;
+    border: 2px solid #212121;
+    transition: background-color 0.3s;
+}
+#image-upload:hover {
+    background-color: #212121;
+    color: #fff;
+    transition: 0.4s;
+}

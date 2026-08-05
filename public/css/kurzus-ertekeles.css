@@ -1,0 +1,15 @@
+.rating-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem 0.5rem 1rem;
+    border-bottom: 1px solid #e0e0e0;
+
+    font-size: 1.15rem;
+}
+
+@media (max-width: 768px) {
+    .rating-card-header {
+        flex-direction: column;
+    }
+}

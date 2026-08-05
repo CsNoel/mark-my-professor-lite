@@ -1,0 +1,53 @@
+#admin-panel {
+    display: flex;
+    flex-direction: column;
+
+    background: var(--background-color);
+}
+
+#admin-panel > div {
+    background: var(--primary-color);
+    padding: 2rem;
+
+}
+
+#admin-users-list {
+    display: grid;
+    grid-template-columns: min-content min-content auto auto;
+
+    background: var(--light-background-color);
+
+}
+
+.admin-user-data-header {
+    color: var(--secondary-color);
+    font-weight: bold;
+
+    font-size: 2rem;
+
+    text-align: center;
+
+    background: var(--secondary-background-color);
+
+    margin: 0;
+    padding: 1rem;
+}
+
+.admin-panel-user-data {
+    white-space: nowrap;
+
+    padding: 2rem 1rem;
+
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+.admin-subscribe-toggle-button {
+    width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+    #admin-users-list {
+        grid-template-columns: min-content auto;
+    }
+
+}

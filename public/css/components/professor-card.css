@@ -1,0 +1,209 @@
+.main-content {
+    width: 100%;
+}
+
+.data-view-button,
+.data-view-button {
+    padding: 0.5rem;
+}
+
+.data-view-button img {
+    width: 1.5rem;
+    cursor: pointer;
+    display: flex;
+}
+
+.professor-card-data-container {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.avg-rating-range {
+    width: 100%;
+    height: 1.5rem;
+
+    background: var(--tertiary-background-color);
+
+    overflow: hidden;
+
+    padding: 0.20rem;
+}
+
+.avg-rating-range, .avg-rating-fill {
+    border-radius: 1rem;
+}
+
+.avg-rating-fill {
+    width: 0;
+    height: 100%;
+
+    background: var(--secondary-color);
+
+    color: var(--secondary-text-color);
+
+    font-weight: 600;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+
+#pclc[data-view="grid"] .professor-card-container {
+    width: 10rem;
+    height: 14rem;
+
+    background-color: var(--primary-color);
+
+    overflow: hidden;
+
+    transition: filter 0.5s ease;
+}
+
+#pclc[data-view="grid"] .professor-card-rate {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    background: #000000d0;
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 1.5rem;
+
+    transform: translateY(0);
+
+    transition: transform 0.5s ease;
+}
+
+#pclc[data-view="grid"] .professor-card-container:hover .professor-card-rate {
+    transform: translateY(-100%);
+}
+
+#pclc[data-view="grid"] .professor-card-info {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--primary-color);
+
+    transition: filter 0.5s ease;
+}
+
+#pclc[data-view="grid"] .professor-card-container:hover {
+    cursor: pointer;
+}
+
+#pclc[data-view="grid"] .professor-card-image {
+    flex: 10;
+}
+
+#pclc[data-view="grid"] .professor-card-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#pclc[data-view="grid"] .professor-card-header, #pclc[data-view="grid"] .professor-card-data-container {
+    display: none;
+}
+
+#pclc[data-view="grid"] .professor-card-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 3;
+
+    text-align: center;
+    font-size: 1.25em;
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    background-color: var(--secondary-color);
+    color: var(--secondary-text-color);
+}
+
+/*------------------------------*/
+
+#pclc[data-view="list"] .professor-card-container {
+    background-color: var(--secondary-background-color);
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 10px;
+}
+
+#pclc[data-view="list"] .professor-card-rate {
+    display: none;
+}
+
+#pclc[data-view="list"] .professor-card-container:hover .professor-card-rate {
+}
+
+#pclc[data-view="list"] .professor-card-info {
+    display: flex;
+    padding: 10px;
+}
+
+#pclc[data-view="list"] .professor-card-container:hover {
+}
+
+#pclc[data-view="list"] .professor-card-image {
+    width: 250px;
+}
+
+#pclc[data-view="list"] .professor-card-image > img {
+    width: 200px;
+    clip-path: margin-box;
+    border-radius: 15px;
+}
+
+#pclc[data-view="list"] .professor-card-name {
+    display: none;
+}
+
+.professor-card-header {
+    padding: 1rem;
+
+    font-size: 1.5rem;
+}
+
+.data-view-button {
+    background-color: var(--secondary-color);
+
+    border-radius: 0.75rem;
+}
+
+.data-view-button[data-state="active"] {
+    filter: brightness(0.5);
+}
+
+.professor-card-data-container {
+    gap: 1.25rem;
+}
+
+.professor-card-data-container div {
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (max-width: 768px) {
+
+    .professor-card-rate {
+        display: none;
+    }
+}
+

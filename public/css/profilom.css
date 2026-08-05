@@ -1,0 +1,232 @@
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+}
+
+main {
+    padding: 3rem;
+    background-color: #1e1e1e;
+    width: 90%;
+    margin: auto;
+    margin-top: 2rem;
+    margin-right: auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    height: 100%;
+}
+/*#region aside*/
+
+.aside {
+    padding: 2.5rem;
+    background-color: var(--fourtry-background-color);
+    border-radius: 30px;
+}
+
+.user-image form {
+    display: flex;
+    margin-top: 1rem;
+    justify-content: space-between;
+}
+#delete-form{
+    justify-content: center;
+}
+.user-image input {
+    display: none;
+}
+
+
+#user-image-upload {
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #21212157;
+    color: #fff;
+    border: 2px solid #212121;
+    transition: background-color 0.3s;
+}
+#user-image-upload:hover{
+    background-color: #212121;
+    color: #fff;
+    transition: 0.4s;
+}
+
+.user-image img {
+    width: 13rem;
+    height: 13rem;
+    border-radius: 200px;
+}
+
+
+/*#endregion aside*/
+
+.vel-content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5rem;
+}
+
+.userdata-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.bside {
+    padding: 2.5rem;
+    background-color: var(--fourtry-background-color);
+    border-radius: 30px;
+    color: #fff;
+    width: 100%;
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.modified-content {
+    padding: 1rem 3rem 1rem 3rem;
+    height: 100%;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+}
+
+.modified-content > form {
+    margin-bottom: 5rem;
+}
+
+.modified-content > form:last-of-type {
+    margin-bottom: 0;
+}
+
+.bside h1 {
+    text-align: center;
+    margin-top: 0px;
+}
+
+.data {
+    padding: 10px;
+    margin: 10px;
+    margin-top: 2rem;
+    display: flex;
+    gap: 3rem;
+    font-size: 1.5rem;
+    justify-content: center;
+}
+
+.data div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.userdata-type div {
+    font-weight: bold;
+}
+
+.menu {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.menu div {
+    padding: 10px 20px;
+
+    color: #fff;
+    border: 2px solid #212121;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.menu div:hover {
+    background-color: #212121;
+}
+
+#delete-button {
+    border: 1px solid #750a0a;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    margin-right: 5%;
+    cursor: pointer;
+    width: 10rem;
+    text-align: center;
+    color: red;
+}
+
+#delete-button:hover {
+    background-color: #21212157;
+    color: #db3535;
+    border: 1px solid #4d2525;
+    transition: 0.4s;
+}
+
+.modified-buttons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.stud {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.meret {
+    width: 40%;
+}
+
+
+
+@media screen and (max-width: 1200px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .user-image img {
+        margin: auto;
+    }
+}
+
+@media screen and (max-width: 726px) {
+    .content {
+        padding: 0px;
+    }
+
+    main {
+        margin: 0px;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 664px) {
+    main,
+    .modified-content {
+        padding: 0px;
+    }
+
+    .data {
+        font-size: 15px;
+    }
+
+    .bside {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}

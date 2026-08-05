@@ -1,0 +1,7 @@
+* {
+    all: unset;
+}
+
+head, title {
+    display: none !important;
+}

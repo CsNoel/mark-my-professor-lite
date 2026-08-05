@@ -1,0 +1,55 @@
+.professor-rating-card {
+    background-color: var(--light-background-color);
+
+    border-radius: 10px;
+
+    padding: 1rem;
+}
+
+.professor-rating-card-author {
+    font-size: 1.1rem;
+
+    margin-bottom: 1rem;
+}
+
+.rating-card-ratings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    row-gap: 1rem;
+    column-gap: 2rem;
+}
+
+.rating-card-rating > .rating-range {
+    height: 1.5rem;
+
+    padding: 0.25rem;
+}
+
+.professor-rating-card-range-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.professor-rating-card-text {
+    margin-top: 1.5rem;
+}
+
+.professor-rating-card-text-title {
+    display: block;
+
+    margin-bottom: 0.5rem;
+
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.professor-rating-card-text-text {
+    width: 100%;
+
+    padding: 0.75rem;
+
+    background-color: var(--tertiary-background-color);
+
+    border-radius: 10px;
+}

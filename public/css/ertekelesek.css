@@ -1,0 +1,207 @@
+#main-window {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+#sidebar {
+    width: 25%;
+    background-color: var(--secondary-background-color);
+}
+
+#content {
+    background-color: var(--background-color);
+    display: flex;
+    padding: 2rem;
+}
+
+
+.main-content {
+    width: 100%;
+
+    padding: 2rem;
+}
+
+#professor-card-content {
+    margin-bottom: 5rem;
+}
+
+#professor-ratings-title {
+    font-size: 2rem;
+    font-weight: bold;
+
+}
+
+.professor-card-container {
+    background: var(--light-background-color);
+    width: 100%;
+    border-radius: 10px;
+}
+
+.professor-card-rate {
+    display: none;
+}
+
+.professor-card-container:hover .professor-card-rate {
+
+}
+
+.professor-card-data-container {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.professor-card-info {
+
+    display: flex;
+    padding: 10px;
+}
+
+.avg-rating-range {
+    width: 100%;
+    height: 1.5rem;
+
+    background: var(--tertiary-background-color);
+
+    overflow: hidden;
+
+    padding: 0.20rem;
+}
+
+.avg-rating-range, .avg-rating-fill {
+    border-radius: 1rem;
+}
+
+.avg-rating-fill {
+    width: 0;
+    height: 100%;
+
+    background: var(--secondary-color);
+
+    color: var(--secondary-text-color);
+
+    font-weight: 600;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+.professor-card-image {
+    width: 250px;
+
+    text-align: center;
+}
+
+.professor-card-image > img {
+    width: 200px;
+}
+
+.professor-card-name {
+    padding: 10px;
+}
+
+#rating-form {
+    position: sticky;
+    top: 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2rem;
+
+    padding: 1rem 2rem;
+
+}
+
+#delete-rating-form {
+    position: sticky;
+    top: 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2rem;
+
+    padding: 1rem 2rem;
+
+}
+
+#delete-rating-form > * {
+    width: 100%;
+}
+
+.form-label {
+    display: block;
+
+    margin-bottom: 0.5rem;
+}
+
+.rating-range-label {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.rating-range {
+    background-color: var(--tertiary-background-color);
+
+    width: 100%;
+    height: 0.5rem;
+
+    border-radius: 0.8rem;
+
+    accent-color: var(--secondary-color);
+}
+
+#text {
+    background-color: var(--tertiary-background-color);
+
+    width: 100%;
+
+    color: var(--primary-text-color);
+
+    min-width: 100%;
+    max-width: 100%;
+
+    border-radius: 0.8rem;
+    padding: 1rem;
+
+    resize: none;
+}
+
+
+
+#professor-rating-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+@media screen and (max-width: 1200px) {
+    .professor-card-info {
+        flex-direction: column;
+
+        gap: 2rem;
+
+        height: auto !important;
+    }
+
+    .rating-card-ratings {
+        grid-template-columns: 1fr !important;
+    }
+
+    #main-window {
+        flex-direction: column;
+    }
+
+    #sidebar {
+        width: 100%;
+    }
+
+    #content {
+        width: 100%;
+    }
+}

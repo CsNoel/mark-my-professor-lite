@@ -1,0 +1,23 @@
+Leírás a projekt beüzemeléséhez.
+
+1. Lépés, másold ki a php.ini fájlt a ./setup mappából az xampp/php mappába és fogadd el a felülírást
+
+Ennyi :)
+
+Fiókok:
+
+Diák/Admin:
+neptun: DIAK
+jelszo: IAmTheDiak69!
+
+Kollath:
+neptun: KOLLATH
+jelszo: TheBestTeacherEver69!
+
+Bármi más fiók:
+neptun: <teljes nev szokoz nelkul nagy betuvel>
+jelszo: TesztJelszo4You!
+
+pl
+nev: Gipsz Jakab
+neptun: GIPSZJAKAB
